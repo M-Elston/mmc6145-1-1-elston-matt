@@ -1,0 +1,73 @@
+.project .card-vertical {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.project .card-vertical .card-img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.project .card-horizontal {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-align: left;
+    width: 500px;
+}
+
+.project .card-horizontal .card-img {
+    width: 120px;
+    height: 120px;
+    flex-shrink: 0;
+    border-radius: 8px;
+}
+
+.project .card-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.project .card {
+    background-color: var(--secondary-color);
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 500px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.project .card:hover {
+    transform: translateY(-5px);
+}
+
+.project .card h3 {
+    margin: 0 0 5px 0;
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.project .card-description {
+    font-size: 0.95rem;
+    color: #555;
+    margin: 0;
+    text-decoration: none;
+}
+
+.project .card-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.project .card-link {
+    text-decoration: none;
+    color: inherit;
+    display: inline-block;
+}

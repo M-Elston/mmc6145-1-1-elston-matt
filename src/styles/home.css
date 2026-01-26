@@ -1,0 +1,103 @@
+.home-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+    font-family: 'Arial', sans-serif;
+    background-color: #F8F8FF;
+}
+
+.home-container h1 {
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.home-container .jumbotron {
+    position: relative;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: var(--secondary-color);
+    padding: 60px 40px;
+    border-radius: 10px;
+    text-align: left;
+    background-image: url('https://picsum.photos/id/121/1200/600');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.home-container .jumbotron::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.4);
+    border-radius: 10px;
+    z-index: 0;
+}
+
+.home-container .text-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    z-index: 2;
+}
+
+.home-container .jumbotron h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.home-container .jumbotron .subtitle {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: var(--secondary-color);
+}
+
+.home-container .about-btn {
+    background-color: orangered;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    max-width: fit-content;
+}
+
+.home-container .about-btn:hover {
+    background-color: white;
+    color: orangered;
+}
+
+.home-container h2 {
+    font-size: 2rem;
+    color: var(--primary-color);
+}
+
+.home-container .cards-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.home-container .cards-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.home-container .cards-row > .project {
+    flex: 0 1 250px;
+}

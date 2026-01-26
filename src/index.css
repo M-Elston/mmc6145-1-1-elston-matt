@@ -1,3 +1,17 @@
+:root {
+  --space: 12px;
+  --primary-color: #0021A5;
+  --secondary-color: orange;
+}
+
 body {
-  margin: 0;
+  padding-top: 80px;
+  font-family: 'League Spartan', sans-serif;
+  background-color: #F8F8FF;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }

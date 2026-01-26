@@ -1,13 +1,20 @@
 import { Link } from "react-router-dom"
+import logo from "../assets/images/logo.png"
+import styles from "../styles/header.css"
 
 export default function Header() {
     return (
-        <header style={{ background: "red", padding: "1rem", color: "white" }}>
-            <nav>
-                <Link to="/">Home</Link> |{" "}
-                <Link to="/about">About</Link> |{" "}
-                <Link to="/contact">Contact</Link>
-            </nav>
+        <header className="header">
+            <div className="navContainer">
+                <Link to="/">
+                    <img src={logo} alt="logo" className="logo" />
+                </Link>
+                
+                <div className="navLinks">
+                    <Link to="/about">About</Link> |{" "}
+                    <Link to="/contact">Contact</Link>
+                </div>
+            </div>
         </header>
     )
 }

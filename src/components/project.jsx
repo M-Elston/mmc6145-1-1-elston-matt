@@ -1,11 +1,27 @@
-export default function({ title, description, link }) {
+import React from "react";
+import { Link } from "react-router-dom";
+import "../styles/project.css";
+
+export default function Project({ title, description, img, link, layout = "vertical" }) {
+    const CardContent = () => (
+        <div className={`card ${img ? `card-${layout}` : ""}`}>
+            {img && <img src={img} alt={title} className="card-img" />}
+            <div className="card-text">
+                <h3>{title}</h3>
+                {description && <p className="card-description">{description}</p>}
+            </div>
+        </div>
+    );
+
     return (
         <div className="project">
-            <h3>{title}</h3>
-            <p>{description}</p>
-            <a href={link} target="_blank" rel="noopener noreferrer">
-                View Project
-            </a>
+            {link ? (
+                <Link to={link} className="card-link">
+                    <CardContent />
+                </Link>
+            ) : (
+                <CardContent />
+            )}
         </div>
-    )
+    );
 }
