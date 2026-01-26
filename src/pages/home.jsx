@@ -1,7 +1,7 @@
 import '../styles/home.css'
 import bookCover from "../assets/images/book-cover.png"
 import emailBlast from "../assets/images/email-blast.png"
-import AZHS from "../assets/images/AZHS-Redesign.png"
+import AZHS from "../assets/images/AZHS-ReDesign.png"
 import { Link } from "react-router-dom"
 import Project from "../components/project"
 
