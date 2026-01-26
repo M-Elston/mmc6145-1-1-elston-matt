@@ -14,7 +14,7 @@ export default function About() {
       title: "Employment",
       link: "/",
       img: "https://picsum.photos/id/60/200",
-      description: "Work Experiene, internships, and volunteer work."
+      description: "Work Experience, internships, and volunteer work."
     },
     { 
       title: "Writing Samples",
